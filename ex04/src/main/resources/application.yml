@@ -1,0 +1,9 @@
+spring:
+  application:
+    name: ecommerce-api
+
+management:
+  endpoints:
+    web:
+      exposure:
+        include: prometheus

@@ -1,0 +1,13 @@
+Ubuntu 24.04.5 LTS
+Docker 29.1.3
+ecommerce-api running
+prometheus running
+Checking /etc/prometheus/prometheus.yml
+ SUCCESS: /etc/prometheus/prometheus.yml is valid prometheus config file syntax
+
+http://ecommerce-api:8080/actuator/prometheus up
+up
+{'__name__': 'up', 'instance': 'ecommerce-api:8080', 'job': 'backend'} 1
+POST /-/reload HTTP 200
+prometheus_config_last_reload_success_timestamp_seconds 1.7986521573571358e+09
+prometheus_config_last_reload_successful 1
